@@ -19,7 +19,7 @@
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
     "@next/mdx": "^16.2.4",
-    "axios": "^0.31.0",
+    "axios": "^0.32.0",
     "gray-matter": "^4.0.2",
     "modern-normalize": "^3.0.1",
     "next": "^15.5.15",
