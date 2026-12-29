@@ -30,7 +30,7 @@
     "rehype-pretty-code": "^0.14.3",
     "rehype-slug": "^6.0.0",
     "remark-frontmatter": "^5.0.0",
-    "remark-mdx-frontmatter": "^5.2.0",
+    "remark-mdx-frontmatter": "^6.0.0",
     "remark-numbered-footnote-labels": "^1.1.0",
     "rss": "^1.2.2",
     "shiki": "^4.0.2",
